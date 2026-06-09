@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newsletter — DJ's Argentinos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header>
+    <nav class="main-nav">
+      <a href="Index.html" class="logo-link" aria-label="DJ's Argentinos">
+        <img src="img/Logo.png" alt="Logo DJ's Argentinos">
+      </a>
+
+      <button type="button" class="mobile-menu-toggle" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="Index.html#inicio">Inicio</a></li>
+          <li class="has-dropdown">
+            <a href="Index.html#djs">DJ's <span class="arrow">▾</span></a>
+            <ul class="dropdown">
+              <li><a href="Index.html#djs">DJ's Top Arg</a></li>
+              <li><a href="Index.html#talentos">Nuevos Talentos</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="Index.html#generos">Géneros <span class="arrow">▾</span></a>
+            <ul class="dropdown">
+              <li><a href="Index.html#generos">Progressive House</a></li>
+              <li><a href="Index.html#generos">Melodic Techno & House</a></li>
+              <li><a href="Index.html#generos">Techno & Hard Techno</a></li>
+              <li><a href="Index.html#generos">Tech House</a></li>
+              <li><a href="Index.html#generos">Organic House</a></li>
+            </ul>
+          </li>
+          <li><a href="newsletter.html">Newsletter</a></li>
+          <li><a href="Index.html#autor">Autor</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-actions">
+        <a href="newsletter.html" class="nav-cta">Suscribite</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="newsletter-hero">
+      <!-- Panel izquierdo: copy + formulario -->
+      <div class="newsletter-copy-panel">
+        <span class="eyebrow">Newsletter</span>
+        <h1>No te pierdas el sonido de la electrónica argentina</h1>
+        <p class="hero-copy">
+          Lanzamientos, festivales, artistas emergentes y tendencias de la escena electrónica argentina, directo a tu casilla. Sin spam. Solo lo que importa.
+        </p>
+
+        <!-- Selector de tipo de suscripción -->
+        <div class="subscription-type">
+          <button type="button" class="sub-type-btn active" data-type="mensual">Suscripción Mensual</button>
+          <button type="button" class="sub-type-btn" data-type="semanal">Suscripción Semanal</button>
+        </div>
+
+        <!-- Formulario -->
+        <form class="newsletter-form" action="#" method="POST">
+          <input type="hidden" name="subscription_type" id="sub-type-input" value="mensual">
+          <div class="newsletter-fieldset">
+            <label for="nl-email" class="visually-hidden">Tu email</label>
+            <input type="email" id="nl-email" name="email" placeholder="tuemail@gmail.com" required autocomplete="email">
+            <button type="submit">Unirme ahora</button>
+          </div>
+          <p class="form-note">Sin spam. Podés darte de baja cuando quieras.</p>
+        </form>
+      </div>
+
+      <!-- Panel derecho: Imagen de Bizarrap Activa -->
+      <div class="newsletter-media-panel">
+        <div class="newsletter-image-frame">
+          <img src="img/bizaarg.jpeg" alt="Bizarrap en la escena electrónica argentina" class="newsletter-hero-img">
+          <div class="photo-overlay"></div>
+          <div class="photo-glow"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER UNIVERSIDAD BLAS PASCAL ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="img/Logo.png" alt="DJ's Argentinos Logo">
+        <span>DJ's ARG</span>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contacto</a>
+      </div>
+      <p>© Camilo Germán | Diseño Multimedia-I | Periodismo y nuevos medios | Universidad Blas Pascal | 2026 DJ's Argentinos.</p>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE SPOTIFY -->
+  <a href="https://open.spotify.com/playlist/64nnbQHHT7W2FTy8gbwSGn?utm_source=generator" target="_blank" rel="noopener noreferrer" class="spotify-float-btn" aria-label="Nuestra playlist en Spotify">
+    <span class="spotify-icon" aria-hidden="true">
+      <svg viewBox="0 0 512 512" width="20" height="20" fill="currentColor">
+        <path d="M256 32C132.288 32 32 132.288 32 256s100.288 224 224 224 224-100.288 224-224S379.712 32 256 32zm100.352 316.992c-4.608 6.976-14.208 9.088-21.184 4.48-57.344-38.064-129.408-46.704-214.432-24.856-8.064 2.032-16.416-3.104-18.448-11.168-2.032-8.08 3.104-16.416 11.168-18.448 93.92-23.68 171.712-14.048 235.552 26.312 7.968 5.28 10.784 15.904 6.256 23.68zm24.96-79.68c-5.92 8.96-17.92 11.84-26.88 5.92-65.76-43.44-166.56-56.112-244.96-29.88-9.664 3.04-20.096-2.6-23.12-12.256-3.04-9.664 2.6-20.096 12.256-23.12 92.672-29.024 207.36-15.04 284.624 33.312 8.96 5.92 11.84 17.92 5.92 26.88zm10.24-87.488c-76.48-50.112-203.52-54.752-281.6-29.168-10.768 3.664-22.096-2.272-25.76-13.04-3.664-10.768 2.272-22.096 13.04-25.76 90.88-30.976 233.664-26.784 320.8 33.248 10.208 6.688 13.6 20.288 6.912 30.496-6.72 10.208-20.288 13.632-30.496 6.912z"/>
+      </svg>
+    </span>
+    <span class="spotify-label">Nuestra playlist</span>
+  </a>
+
+  <script>
+    function setupMobileMenu() {
+      const mobileToggle = document.querySelector('.mobile-menu-toggle');
+      const headerEl = document.querySelector('header');
+      if (!mobileToggle || !headerEl) return;
+      mobileToggle.addEventListener('click', () => {
+        const expanded = mobileToggle.getAttribute('aria-expanded') === 'true';
+        mobileToggle.setAttribute('aria-expanded', String(!expanded));
+        headerEl.classList.toggle('nav-open', !expanded);
+      });
+    }
+
+    const subBtns = document.querySelectorAll('.sub-type-btn');
+    const subInput = document.getElementById('sub-type-input');
+
+    subBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        subBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        if (subInput) subInput.value = btn.dataset.type;
+      });
+    });
+
+    window.addEventListener('load', setupMobileMenu);
+  </script>
+</body>
+</html>

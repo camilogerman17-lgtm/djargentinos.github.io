@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DJ's Argentinos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header>
+    <nav class="main-nav">
+      <a href="Index.html" class="logo-link" aria-label="DJ's Argentinos">
+        <img src="img/Logo.png" alt="Logo DJ's Argentinos">
+      </a>
+
+      <button type="button" class="mobile-menu-toggle" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li class="has-dropdown">
+            <a href="#djs">DJ's <span class="arrow">▾</span></a>
+            <ul class="dropdown">
+              <li><a href="#djs">DJ's Top Arg</a></li>
+              <li><a href="#talentos">Nuevos Talentos</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#generos" id="nav-generos-root">Géneros <span class="arrow">▾</span></a>
+            <ul class="dropdown">
+              <li><a href="#generos" class="nav-genre-link" data-genre="0">Progressive House</a></li>
+              <li><a href="#generos" class="nav-genre-link" data-genre="1">Melodic Techno & House</a></li>
+              <li><a href="#generos" class="nav-genre-link" data-genre="2">Techno & Hard Techno</a></li>
+              <li><a href="#generos" class="nav-genre-link" data-genre="3">Tech House</a></li>
+              <li><a href="#generos" class="nav-genre-link" data-genre="4">Organic House</a></li>
+            </ul>
+          </li>
+          <li><a href="newsletter.html">Newsletter</a></li>
+          <li><a href="#autor">Autor</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-actions">
+        <a href="newsletter.html" class="nav-cta">Suscribite</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="inicio">
+      <video class="hero-video" autoplay muted loop playsinline>
+        <source src="mp4/videofondo1.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>DJ's argentinos</h1>
+        <div class="hero-box">
+          <p>
+            Descubrí artistas argentinos de música electrónica, desde leyendas históricas hasta nuevos talentos emergentes. Explorá géneros, sonidos y escenas que marcaron al país.
+          </p>
+          <a href="#djs" class="hero-btn">Explorar artistas</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DJ'S TOPS ===== -->
+    <section class="top-djs" id="djs">
+      <h2>DJ's Tops Arg</h2>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Anterior">‹</button>
+        <div class="cards-container" id="djs-carousel">
+
+          <!-- CARD 1: BIZARRAP -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <img class="img-bizarrap" src="img/bizarrap.jpeg" alt="Bizarrap">
+              <a href="https://open.spotify.com/intl-es/artist/716NhGYqD1jl2wI1Qkgq36" target="_blank" class="play-btn" aria-label="Escuchar en Spotify">▶</a>
+            </div>
+            <div class="card-body">
+              <h3>Bizarrap</h3>
+              <p>Productor argentino reconocido mundialmente por sus Music Sessions.</p>
+              <div class="card-footer">
+                <span class="genre-tag">🎵 Trap / Electrónica</span>
+                <a href="https://es.wikipedia.org/wiki/Bizarrap" target="_blank" class="card-link">Conocer más</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 2: HERNÁN CATTÁNEO -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <img class="img-hernan" src="img/hernan.jpeg" alt="Hernán Cattáneo">
+              <a href="https://open.spotify.com/intl-es/artist/4mpJaw5y17CIN08qqe8EfB" target="_blank" class="play-btn" aria-label="Escuchar en Spotify">▶</a>
+            </div>
+            <div class="card-body">
+              <h3>Hernán Cattáneo</h3>
+              <p>Referente internacional del progressive house argentino.</p>
+              <div class="card-footer">
+                <span class="genre-tag">🎵 Progressive House</span>
+                <a href="https://www.hernancattaneo.com/" target="_blank" class="card-link">Conocer más</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 3: FER PALACIO -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <img class="img-ferpa" src="img/ferpa.jpeg" alt="Fer Palacio">
+              <a href="https://open.spotify.com/intl-es/artist/4frBEXn8nhWzOVwfCSpuYB" target="_blank" class="play-btn" aria-label="Escuchar en Spotify">▶</a>
+            </div>
+            <div class="card-body">
+              <h3>Fer Palacio</h3>
+              <p>DJ argentino reconocido por sus remixes con artistas como Nicky Jam, Bad Bunny, Daddy Yankee y otros.</p>
+              <div class="card-footer">
+                <span class="genre-tag">🎵 Cumbia / Reggaetón</span>
+                <a href="https://www.ferpalacio.com.ar/" target="_blank" class="card-link">Conocer más</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 4: ØOSTIL -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <img class="img-oostil" src="img/oostil.png" alt="Øostil">
+              <a href="https://open.spotify.com/intl-es/artist/7E0ZeAt3clBvTXWsvOIV7v" target="_blank" class="play-btn" aria-label="Escuchar en Spotify">▶</a>
+            </div>
+            <div class="card-body">
+              <h3>Øostil</h3>
+              <p>Primer artista argentino en formar parte estable de Afterlife, con un sonido vanguardista y minimalista que domina clubes y festivales internacionales.</p>
+              <div class="card-footer">
+                <span class="genre-tag">🎵 Melodic Techno</span>
+                <a href="https://www.instagram.com/oostil__/" target="_blank" class="card-link">Conocer más</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 5: VICTORIA ENGEL -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <img class="img-vicengel" src="img/vicengel.png" alt="Victoria Engel">
+              <a href="https://open.spotify.com/intl-es/artist/2yNhH2Dks4MsBo79ozjpDa" target="_blank" class="play-btn" aria-label="Escuchar en Spotify">▶</a>
+            </div>
+            <div class="card-body">
+              <h3>Victoria Engel</h3>
+              <p>Referente del techno underground en Argentina, respetada por su técnica precisa y sus sets oscuros e hipnóticos.</p>
+              <div class="card-footer">
+                <span class="genre-tag">🎵 Techno / Industrial</span>
+                <a href="https://www.victoriaengel.com.ar/" target="_blank" class="card-link">Conocer más</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 6: SOUNDEXILE -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <img class="img-soundexile" src="img/soundexile.jpeg" alt="Soundexile">
+              <a href="https://open.spotify.com/intl-es/artist/0fCvNSLDgVZZGQK2GfYOEg" target="_blank" class="play-btn" aria-label="Escuchar en Spotify">▶</a>
+            </div>
+            <div class="card-body">
+              <h3>Soundexile</h3>
+              <p>Dúo clave del progressive house argentino, productores de confianza de Hernán Cattáneo y creadores de tracks icónicos para la escena nacional.</p>
+              <div class="card-footer">
+                <span class="genre-tag">🎵 Progressive House / Melodic</span>
+                <a href="https://www.instagram.com/sxsoundexile/" target="_blank" class="card-link">Conocer más</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <button class="carousel-btn next" aria-label="Siguiente">›</button>
+      </div>
+    </section>
+
+    <!-- ===== NUEVOS TALENTOS ===== -->
+    <section class="talentos" id="talentos">
+      <h2>Nuevos Talentos</h2>
+      <div class="cards-container talentos-grid">
+
+        <!-- TALENTO 1: TOBIAS GERARD -->
+        <article class="card">
+          <div class="card-img-wrap">
+            <img class="img-tobias" src="img/tobiasgerard.png" alt="Tobias Gerard">
+            <a href="https://open.spotify.com/intl-es/artist/1ReDnqgOhy44VBuE0zvIaB?si=9P-NToHjTEmLbakhBB0SBA" target="_blank" class="play-btn" aria-label="Escuchar en Spotify">▶</a>
+          </div>
+          <div class="card-body">
+            <h3>Tobias Gerard</h3>
+            <p>Su track “Go” lanzado a fines de mayo editado por Black Book Records escaló hasta el top 6 del chart global de Tech House en Beatport.</p>
+            <div class="card-footer">
+              <span class="genre-tag">🎵 Tech House</span>
+              <a href="https://tobiasgerard.bandcamp.com/" target="_blank" class="card-link">Conocer más</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- TALENTO 2: CANDE GARISO -->
+        <article class="card">
+          <div class="card-img-wrap">
+            <img class="img-cande" src="img/candegariso.jpeg" alt="Cande Gariso">
+            <a href="https://open.spotify.com/intl-es/artist/6sVCG1ok0JYbijBqqAO2kg?si=GXt2_dnLT46XFDrMde9-Rw" target="_blank" class="play-btn" aria-label="Escuchar en Spotify">▶</a>
+          </div>
+          <div class="card-body">
+            <h3>Cande Gariso</h3>
+            <p>DJ cordobesa de 23 años seleccionada por Bizarrap para ser figura junto con él en el calendario de Ibiza del 2026.</p>
+            <div class="card-footer">
+              <span class="genre-tag">🎵 Cachengue</span>
+              <a href="https://www.candegariso.com/" target="_blank" class="card-link">Conocer más</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- TALENTO 3: BLACK SENSE -->
+        <article class="card">
+          <div class="card-img-wrap">
+            <img class="img-blacksense" src="img/blacksense.png" alt="Black Sense">
+            <a href="https://open.spotify.com/intl-es/artist/1mNaFNd040ikmEIjqfuYpw?si=yGEGAsUgS4ycJwaqOLnCGg" target="_blank" class="play-btn" aria-label="Escuchar en Spotify">▶</a>
+          </div>
+          <div class="card-body">
+            <h3>Black Sense</h3>
+            <p>(Juan Martinez). Seleccionado en la prestigiosa lista global "Future Of Dance" de 101Tracklists, ubicando su nombre junto a grandes figuras mundiales de la electrónica.</p>
+            <div class="card-footer">
+              <span class="genre-tag">🎵 Tech House</span>
+              <a href="https://www.instagram.com/blanksense/" target="_blank" class="card-link">Conocer más</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== GÉNEROS — VINILO ===== -->
+    <section class="generos" id="generos">
+      <h2>Géneros</h2>
+      <p class="generos-subtitle">Descubrí los géneros más escuchados de la electrónica argentina hoy:</p>
+
+      <div class="vinyl-wrapper">
+        <div class="vinyl-disc" id="vinyl-disc">
+          <svg class="vinyl-svg" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+            <!-- Grooves base del disco -->
+            <circle cx="250" cy="250" r="240" fill="#111" stroke="#1a1a1a" stroke-width="1"/>
+            <circle cx="250" cy="250" r="230" fill="none" stroke="#1e1e1e" stroke-width="1.5"/>
+            <circle cx="250" cy="250" r="220" fill="none" stroke="#181818" stroke-width="1"/>
+            <circle cx="250" cy="250" r="210" fill="none" stroke="#1c1c1c" stroke-width="1.5"/>
+            <circle cx="250" cy="250" r="200" fill="none" stroke="#181818" stroke-width="1"/>
+            <circle cx="250" cy="250" r="190" fill="none" stroke="#1e1e1e" stroke-width="1.5"/>
+            <circle cx="250" cy="250" r="180" fill="none" stroke="#181818" stroke-width="1"/>
+            <circle cx="250" cy="250" r="170" fill="none" stroke="#1c1c1c" stroke-width="1.5"/>
+            <circle cx="250" cy="250" r="160" fill="none" stroke="#181818" stroke-width="1"/>
+            <circle cx="250" cy="250" r="150" fill="none" stroke="#1e1e1e" stroke-width="1.5"/>
+            <circle cx="250" cy="250" r="140" fill="none" stroke="#181818" stroke-width="1"/>
+            <circle cx="250" cy="250" r="130" fill="none" stroke="#1c1c1c" stroke-width="1.5"/>
+            <circle cx="250" cy="250" r="120" fill="none" stroke="#181818" stroke-width="1"/>
+
+            <!-- Anillos interactivos concéntricos -->
+            <circle class="vinyl-line" data-genre="0" cx="250" cy="250" r="215" fill="none" stroke="#7c6fff" stroke-width="3" opacity="0.6"/>
+            <circle class="vinyl-line" data-genre="1" cx="250" cy="250" r="195" fill="none" stroke="#00d4ff" stroke-width="3" opacity="0.6"/>
+            <circle class="vinyl-line" data-genre="2" cx="250" cy="250" r="175" fill="none" stroke="#ff4444" stroke-width="3" opacity="0.6"/>
+            <circle class="vinyl-line" data-genre="3" cx="250" cy="250" r="155" fill="none" stroke="#5fe09a" stroke-width="3" opacity="0.6"/>
+            <circle class="vinyl-line" data-genre="4" cx="250" cy="250" r="135" fill="none" stroke="#ffb347" stroke-width="3" opacity="0.6"/>
+
+            <!-- Etiqueta central del vinilo -->
+            <circle cx="250" cy="250" r="78" fill="#1a0000"/>
+            <circle cx="250" cy="250" r="76" fill="url(#labelGrad)"/>
+            <circle cx="250" cy="250" r="12" fill="#111" stroke="#333" stroke-width="1"/>
+
+            <defs>
+              <radialGradient id="labelGrad" cx="50%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#cc1111"/>
+                <stop offset="100%" stop-color="#880000"/>
+              </radialGradient>
+            </defs>
+
+            <text x="250" y="244" text-anchor="middle" fill="white" font-family="'Barlow Condensed', sans-serif" font-size="13" font-weight="700" letter-spacing="3">GÉNEROS</text>
+            <text x="250" y="261" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="'Barlow Condensed', sans-serif" font-size="8" letter-spacing="2">DJ'S ARG</text>
+          </svg>
+        </div>
+
+        <div class="vinyl-labels">
+          <div class="vinyl-genre-label" data-genre="0"><span>Progressive House</span></div>
+          <div class="vinyl-genre-label" data-genre="1"><span>Melodic Techno & House</span></div>
+          <div class="vinyl-genre-label" data-genre="2"><span>Techno & Hard Techno</span></div>
+          <div class="vinyl-genre-label" data-genre="3"><span>Tech House</span></div>
+          <div class="vinyl-genre-label" data-genre="4"><span>Organic House</span></div>
+        </div>
+      </div>
+
+      <!-- Ventana de información interactiva con link dinámico a Spotify -->
+      <div class="genre-modal" id="genre-modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="genre-modal-inner">
+          <button class="genre-modal-close" id="genre-modal-close" aria-label="Cerrar">✕</button>
+          <div class="genre-modal-color-bar" id="genre-modal-bar"></div>
+          <h3 class="genre-modal-title" id="genre-modal-title"></h3>
+          <p class="genre-modal-text" id="genre-modal-text"></p>
+          <a href="#" id="modal-spotify-link" target="_blank" class="modal-spotify-btn">
+            <span class="play-icon">▶</span>
+            Cómo suena este género
+          </a>
+        </div>
+      </div>
+      <div class="genre-modal-backdrop" id="genre-modal-backdrop"></div>
+    </section>
+
+    <!-- ===== SPOTIFY ===== -->
+    <section class="spotify-section">
+      <h2>Escuchá la escena argentina</h2>
+      <p class="spotify-text">Una selección de sonidos electrónicos para explorar la cultura DJ argentina.</p>
+      <iframe style="border-radius:20px" src="https://open.spotify.com/embed/playlist/64nnbQHHT7W2FTy8gbwSGn?utm_source=generator" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </section>
+
+    <!-- ===== AUTOR (REDACTADO INTEGRAL) ===== -->
+    <section class="autor" id="autor">
+      <h2>Autor</h2>
+      <div class="autor-box">
+        <div class="autor-photo">
+          <img src="img/camilo.jpg" alt="Camilo Germán">
+        </div>
+        <div class="autor-info">
+          <h3>Camilo Germán</h3>
+          <p>
+            Tengo 19 años y soy estudiante de periodismo y nuevos medios en la Universidad Blas Pascal. Elegí este proyecto por mi cercanía al mundo de la música en general y el cariño que le tengo a la electrónica. Mi formación incluye 8 años de estudio de guitarra y 4 de piano, conocimientos que me ayudaron a aprender a mezclar música en mi casa de manera autodidacta durante los años de pandemia (2020 y 2021).
+          </p>
+          <div class="socials">
+  <a href="https://www.instagram.com/camilogermann/?__pwa=1" target="_blank" aria-label="Instagram" class="social-icon">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+  </a>
+  <a href="mailto:camilogerman17@gmail.com" aria-label="Gmail" class="social-icon">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L12 9.73l8.073-6.237C21.69 2.28 24 3.434 24 5.457z"/></svg>
+  </a>
+  <a href="https://wa.me/543517362045" target="_blank" aria-label="WhatsApp" class="social-icon">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="img/Logo.png" alt="DJ's Argentinos Logo">
+        <span>DJ's ARG</span>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contacto</a>
+      </div>
+      <p>© Camilo Germán | Diseño Multimedia-I | Periodismo y nuevos medios | Universidad Blas Pascal | 2026 DJ's Argentinos.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante Spotify -->
+  <a href="https://open.spotify.com/playlist/64nnbQHHT7W2FTy8gbwSGn?utm_source=generator" target="_blank" rel="noopener noreferrer" class="spotify-float-btn" aria-label="Nuestra playlist en Spotify">
+    <span class="spotify-icon" aria-hidden="true">
+      <svg viewBox="0 0 512 512" width="20" height="20" fill="currentColor"><path d="M256 32C132.288 32 32 132.288 32 256s100.288 224 224 224 224-100.288 224-224S379.712 32 256 32zm100.352 316.992c-4.608 6.976-14.208 9.088-21.184 4.48-57.344-38.064-129.408-46.704-214.432-24.856-8.064 2.032-16.416-3.104-18.448-11.168-2.032-8.08 3.104-16.416 11.168-18.448 93.92-23.68 171.712-14.048 235.552 26.312 7.968 5.28 10.784 15.904 6.256 23.68zm24.96-79.68c-5.92 8.96-17.92 11.84-26.88 5.92-65.76-43.44-166.56-56.112-244.96-29.88-9.664 3.04-20.096-2.6-23.12-12.256-3.04-9.664 2.6-20.096 12.256-23.12 92.672-29.024 207.36-15.04 284.624 33.312 8.96 5.92 11.84 17.92 5.92 26.88zm10.24-87.488c-76.48-50.112-203.52-54.752-281.6-29.168-10.768 3.664-22.096-2.272-25.76-13.04-3.664-10.768 2.272-22.096 13.04-25.76 90.88-30.976 233.664-26.784 320.8 33.248 10.208 6.688 13.6 20.288 6.912 30.496-6.72 10.208-20.288 13.632-30.496 6.912z"/></svg>
+    </span>
+    <span class="spotify-label">Nuestra playlist</span>
+  </a>
+
+  <!-- ── CONTROL INTERACTIVO JAVASCRIPT ── -->
+  <script>
+    // Carrusel DJ's Tops
+    const carousel = document.getElementById('djs-carousel');
+    document.querySelector('.carousel-btn.prev').addEventListener('click', () => {
+      carousel.scrollBy({ left: -360, behavior: 'smooth' });
+    });
+    document.querySelector('.carousel-btn.next').addEventListener('click', () => {
+      carousel.scrollBy({ left: 360, behavior: 'smooth' });
+    });
+
+    // Base de datos de géneros con links y descripciones reales
+    const genreData = [
+      { name: 'Progressive House', color: '#7c6fff', link: 'https://open.spotify.com/playlist/0i7ekOdZ239sGwIzRtM3sy?si=4cb0d73e5e274d3e', text: 'El género emblema del país, caracterizado por sus atmósferas envolventes, melodías profundas y transiciones muy largas que invitan a un viaje mental y progresivo en la pista.' },
+      { name: 'Melodic Techno & House', color: '#00d4ff', link: 'https://open.spotify.com/playlist/2gVll5lqahYYLrgozhtq73?si=c80f15b1405a4406', text: 'La tendencia actual que domina los grandes festivales, fusionando el ritmo constante y bailable del house con sintetizadores oscuros, futuristas y de gran carga dramática.' },
+      { name: 'Techno & Hard Techno', color: '#ff4444', link: 'https://open.spotify.com/playlist/37i9dQZF1DWXCzcvFxzeno?si=0b9d9188aad7419d', text: 'El sonido más puro e industrial de la cultura de club. Varía desde ritmos hipnóticos y oscuros hasta bombos pesados, rápidos y de alta energía que definen la escena underground.' },
+      { name: 'Tech House', color: '#5fe09a', link: 'https://open.spotify.com/playlist/1fKBB0eW2aXVzjNAbfjFJt?si=beb5a1caaea24633', text: 'El estilo más dinámico y fiestero de la escena nocturna, combinando la estructura rítmica del techno con líneas de bajo muy marcadas, voces pegadizas y mucho groove.' },
+      { name: 'Organic House', color: '#ffb347', link: 'https://open.spotify.com/playlist/0dal9IzHbBHeA0iM342bz0?si=68448422991341fc', text: 'Una propuesta más relajada, ideal para eventos al aire libre o sunsets, que destaca por sus ritmos lentos, melodías suaves y la incorporación de instrumentos acústicos y sonidos de la naturaleza.' }
+    ];
+
+    // Eventos sobre las líneas del vinilo
+    document.querySelectorAll('.vinyl-line').forEach(line => {
+      const idx = parseInt(line.dataset.genre);
+      const baseColor = genreData[idx].color;
+
+      line.addEventListener('mouseenter', () => {
+        line.style.opacity = '1';
+        line.style.strokeWidth = '6';
+        line.style.filter = `drop-shadow(0 0 10px ${baseColor})`;
+        document.querySelectorAll('.vinyl-genre-label').forEach(l => {
+          if (parseInt(l.dataset.genre) === idx) l.classList.add('active');
+        });
+      });
+
+      line.addEventListener('mouseleave', () => {
+        line.style.opacity = '0.6';
+        line.style.strokeWidth = '3';
+        line.style.filter = '';
+        document.querySelectorAll('.vinyl-genre-label').forEach(l => l.classList.remove('active'));
+      });
+
+      line.addEventListener('click', () => openGenreModal(idx));
+    });
+
+    document.querySelectorAll('.vinyl-genre-label').forEach(label => {
+      const idx = parseInt(label.dataset.genre);
+      label.addEventListener('click', () => openGenreModal(idx));
+    });
+
+    // CORRECCIÓN INTERACTIVA: Lanzar modal desde la Navbar
+    document.querySelectorAll('.nav-genre-link').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const idx = parseInt(link.dataset.genre);
+        setTimeout(() => {
+          openGenreModal(idx);
+        }, 350);
+      });
+    });
+
+    // Apertura y mapeo del Modal flotante
+    function openGenreModal(idx) {
+      const data = genreData[idx];
+      document.getElementById('genre-modal-title').textContent = data.name;
+      document.getElementById('genre-modal-text').textContent = data.text;
+      document.getElementById('genre-modal-bar').style.background = data.color;
+      
+      const spotifyBtn = document.getElementById('modal-spotify-link');
+      spotifyBtn.setAttribute('href', data.link);
+      
+      const modal = document.getElementById('genre-modal');
+      const backdrop = document.getElementById('genre-modal-backdrop');
+      modal.setAttribute('aria-hidden', 'false');
+      modal.classList.add('open');
+      backdrop.classList.add('open');
+    }
+
+    function closeGenreModal() {
+      const modal = document.getElementById('genre-modal');
+      const backdrop = document.getElementById('genre-modal-backdrop');
+      modal.setAttribute('aria-hidden', 'true');
+      modal.classList.remove('open');
+      backdrop.classList.remove('open');
+    }
+
+    document.getElementById('genre-modal-close').addEventListener('click', closeGenreModal);
+    document.getElementById('genre-modal-backdrop').addEventListener('click', closeGenreModal);
+
+    // Mobile menu
+    function setupMobileMenu() {
+      const mobileToggle = document.querySelector('.mobile-menu-toggle');
+      const headerEl = document.querySelector('header');
+      const mobileLinks = document.querySelectorAll('.nav-links a');
+      if (!mobileToggle || !headerEl) return;
+      
+      const toggleMenu = () => {
+        const expanded = mobileToggle.getAttribute('aria-expanded') === 'true';
+        mobileToggle.setAttribute('aria-expanded', String(!expanded));
+        headerEl.classList.toggle('nav-open', !expanded);
+      };
+      
+      mobileToggle.addEventListener('click', toggleMenu);
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          if (headerEl.classList.contains('nav-open')) toggleMenu();
+        });
+      });
+    }
+
+    window.addEventListener('load', setupMobileMenu);
+  </script>
+</body>
+</html>
